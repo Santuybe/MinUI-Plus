@@ -1,8 +1,6 @@
-diff --git forkSrcPrefix/Makefile forkDstPrefix/Makefile
-index 58120a1a88eab75ca13f2ed062f37d075c05a51b..c60ebf68483aebf7a0dc320e4589f29cf6457013 100644
---- forkSrcPrefix/Makefile
-+++ forkDstPrefix/Makefile
-@@ -187,6 +187,26 @@ else ifeq ($(platform), wii)
+--- a/Makefile
++++ b/Makefile
+@@ -187,6 +187,26 @@
  
     EXTRA_INCLUDES := -I$(DEVKITPRO)/libogc/include
     STATIC_LINKING = 1
@@ -26,6 +24,6 @@ index 58120a1a88eab75ca13f2ed062f37d075c05a51b..c60ebf68483aebf7a0dc320e4589f29c
 +   LDFLAGS += -flto
 +   HAVE_NEON = 1
 +   ARCH = arm
- else ifneq (,$(findstring rpi,$(platform)))
-    TARGET := $(TARGET_NAME)_libretro.so
-    fpic := -fPIC
+ 
+ # Nintendo Switch (libnx / Horizon)
+ else ifeq ($(platform), libnx)
