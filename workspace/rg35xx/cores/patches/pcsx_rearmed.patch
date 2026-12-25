@@ -1,6 +1,6 @@
 --- a/Makefile.libretro
 +++ b/Makefile.libretro
-@@ -633,6 +633,25 @@
+@@ -633,6 +633,26 @@
  	BUILTIN_GPU = unai
  	DYNAREC = ari64
  
@@ -13,6 +13,7 @@
 +   # CFLAGS += -marm -mtune=cortex-a9 -mfpu=vfpv3-d16 -mfloat-abi=hard -march=armv7-a
 +   CFLAGS += -marm -mtune=cortex-a9 -mfpu=neon-fp16 -mfloat-abi=hard -march=armv7-a -fomit-frame-pointer
 +   CFLAGS += -ffast-math -fdata-sections -ffunction-sections -fsingle-precision-constant -flto -fPIC -DNO_HWCAP
++   CFLAGS += -DHAVE_LIBRETRO
 +   LDFLAGS += -flto -fPIC
 +   LDFLAGS += -flto
 +   CPU_ARCH := arm
