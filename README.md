@@ -19,6 +19,10 @@ optimized as Onion, without the clunkiness that comes with running everything th
 </p>
 
 > MinUI+ is made for and tested on the **Miyoo A30** only.
+>
+> **For the Miyoo A30 mainline-SD setup only.** Built for Linux 6.18.x mainline kernel (WIP) + Buildroot
+> 2025.02.x userland.
+> **Not for stock Miyoo firmware/OS.** Do not install this build on stock; interfaces and userland differ.
 
 - [Screenshots](#screenshots)
 - [What's new in v1.2](#whats-new-in-v12)
