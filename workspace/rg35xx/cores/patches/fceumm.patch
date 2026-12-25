@@ -1,10 +1,9 @@
 diff --git forkSrcPrefix/Makefile.libretro forkDstPrefix/Makefile.libretro
-index 14b8cbedb12860aedc2bc21119735247929bdbd3..0d1787ef81ffc6cdb2b4982c779a89ef198c954f 100644
+index 5b90d409271332a48ae726dca48a712c3be413be..fefb70a380aaa102eca8a17fa43d8b2e030084a2 100644
 --- forkSrcPrefix/Makefile.libretro
 +++ forkDstPrefix/Makefile.libretro
-@@ -461,6 +461,20 @@ else ifeq ($(platform), miyoo)
+@@ -461,5 +461,19 @@ else ifeq ($(platform), miyoo)
  	PLATFORM_DEFINES += -fomit-frame-pointer -ffast-math -mcpu=arm926ej-s
- 	EXTERNAL_ZLIB = 1
  
 +# RG35XX
 +else ifeq ($(platform), rg35xx)
